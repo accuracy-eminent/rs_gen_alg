@@ -2,6 +2,12 @@
 
 // TODO: Implement initialization
 
+fn init(pop_size: usize, num_params: usize) -> Vec<f64>{
+    // Initialize population as 2d array
+    let population = vec![0.0; pop_size * num_params];
+    population
+}
+
 // TODO: Implement evaluation
 
 // TODO: Implement selection
@@ -11,6 +17,6 @@
 // TODO: Implement mutation
 
 fn main() {
-    let population: [Vec<f64>; 5] = std::array::from_fn(|_| Vec::new());
-    println!("Length of parameters vector: {}", population[0].len());
+    let population = init(5, 6);
+    println!("Length of parameters vector: {}", population.len());
 }
