@@ -1,10 +1,12 @@
-// TODO: Implement GE for objective function
+use rand::RngExt;
 
-// TODO: Implement initialization
+// TODO: Implement objective function
+
 
 fn init(pop_size: usize, num_params: usize) -> Vec<f64>{
     // Initialize population as 2d array
     let population = vec![0.0; pop_size * num_params];
+    // TODO: Implement random weights
     population
 }
 
